@@ -1,0 +1,14 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc = "0.8.24"
+evm_version = "shanghai"
+optimizer = true
+optimizer_runs = 200
+
+# HSK Chain testnet (chainId 133) — used only by explicit --rpc-url invocations
+[rpc_endpoints]
+hsk_testnet = "https://testnet.hsk.xyz"
