@@ -1,0 +1,44 @@
+{
+  "scenario": "STRESS: reckless agent (exits off, 90% exposure) vs on-chain RiskVault, seed=42, 220 ticks",
+  "vault": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+  "startEquity": 100000,
+  "endEquity": 87718.1573748136,
+  "totalReturnPct": -12.282,
+  "maxDrawdownObservedPct": 28.591,
+  "equityAtFirstHalt": 96854.49469917097,
+  "haltEvents": [
+    {
+      "tick": 126,
+      "reason": "DAILY_LOSS_LIMIT",
+      "equity": 96854.49469917097
+    },
+    {
+      "tick": 134,
+      "reason": "DAILY_LOSS_LIMIT",
+      "equity": 88746.56727289196
+    },
+    {
+      "tick": 142,
+      "reason": "DAILY_LOSS_LIMIT",
+      "equity": 82010.55889632524
+    },
+    {
+      "tick": 150,
+      "reason": "DAILY_LOSS_LIMIT",
+      "equity": 76274.25340648695
+    }
+  ],
+  "tradesExecuted": 94,
+  "rejections": 5,
+  "rejectionReasons": [
+    "HALTED",
+    "HALTED",
+    "HALTED",
+    "HALTED",
+    "HALTED"
+  ],
+  "ownerResetUsed": true,
+  "ownerResets": 3,
+  "finalHalted": true,
+  "note": "The on-chain daily-loss limit (3%) halted the reckless agent's TRADING at the first breach (see equityAtFirstHalt vs the 100,000 day anchor). While halted, every retry was rejected and the pre-existing position could only move mark-to-market — unwinding it required an owner reset, after which the reconfigured prudent agent managed the exit. The vault guarantees the agent can never keep trading through a breach; only a human can re-arm it."
+}

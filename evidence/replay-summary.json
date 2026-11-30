@@ -1,0 +1,23 @@
+{
+  "scenario": "seed=42, 220 ticks: UPTREND x60, RANGE x60, CRASH x35, RECOVERY x65",
+  "vault": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+  "chain": "anvil local (identical contracts deploy to HSK testnet 133 via script/Deploy.s.sol)",
+  "startEquity": 100000,
+  "endEquity": 104618.53898622053,
+  "totalReturnPct": 4.619,
+  "peakEquityObserved": 104618.54,
+  "maxDrawdownObservedPct": 2.803,
+  "tradesExecuted": 109,
+  "buys": 69,
+  "sells": 40,
+  "rejections": 1,
+  "rejectionReasons": [
+    "OVERSIZED_ONCHAIN_REVERT"
+  ],
+  "haltEvents": [],
+  "ownerResetUsed": false,
+  "finalHalted": false,
+  "finalHaltReason": "",
+  "finalBaseBalance": 356.65009362955414,
+  "finalQuoteBalance": 70544.257874321
+}

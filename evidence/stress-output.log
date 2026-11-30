@@ -1,0 +1,329 @@
+[setup] RiskVault at 0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9
+[setup] RECKLESS agent config: exits=OFF, maxExposure=90%, riskPct=1% — the vault is the only protection
+[tick 001] UPTREND   price=100.37 equity=100000.00 base=0.0000 action=WARMUP
+[tick 002] UPTREND   price=100.56 equity=100000.00 base=0.0000 action=WARMUP
+[tick 003] UPTREND   price=101.24 equity=100000.00 base=0.0000 action=WARMUP
+[tick 004] UPTREND   price=101.70 equity=100000.00 base=0.0000 action=WARMUP
+[tick 005] UPTREND   price=101.55 equity=100000.00 base=0.0000 action=WARMUP
+[tick 006] UPTREND   price=101.84 equity=100000.00 base=0.0000 action=WARMUP
+[tick 007] UPTREND   price=101.82 equity=100000.00 base=0.0000 action=WARMUP
+[tick 008] UPTREND   price=102.22 equity=100000.00 base=0.0000 action=WARMUP
+[tick 009] UPTREND   price=102.93 equity=100000.00 base=0.0000 action=WARMUP
+[tick 010] UPTREND   price=103.15 equity=100000.00 base=0.0000 action=WARMUP
+[tick 011] UPTREND   price=103.10 equity=100000.00 base=0.0000 action=WARMUP
+[tick 012] UPTREND   price=103.83 equity=100000.00 base=0.0000 action=WARMUP
+[tick 013] UPTREND   price=104.40 equity=100000.00 base=0.0000 action=WARMUP
+[tick 014] UPTREND   price=104.41 equity=100000.00 base=0.0000 action=WARMUP
+[tick 015] UPTREND   price=104.30 equity=100000.00 base=0.0000 action=WARMUP
+[tick 016] UPTREND   price=104.56 equity=100000.00 base=0.0000 action=WARMUP
+[tick 017] UPTREND   price=105.05 equity=100000.00 base=0.0000 action=WARMUP
+[tick 018] UPTREND   price=105.46 equity=100000.00 base=0.0000 action=WARMUP
+[tick 019] UPTREND   price=105.09 equity=100000.00 base=0.0000 action=WARMUP
+  -> BUY 1000.00 sUSD @ 105.32 (signal=MOMENTUM) tx=0x353c7efca5…
+[tick 020] UPTREND   price=105.32 equity=99999.00 base=9.4856 action=BUY
+  -> BUY 1000.00 sUSD @ 106.01 (signal=MOMENTUM) tx=0x3cd299be60…
+[tick 021] UPTREND   price=106.01 equity=100004.54 base=18.9095 action=BUY
+  -> BUY 999.99 sUSD @ 105.70 (signal=MOMENTUM) tx=0xff1e094556…
+[tick 022] UPTREND   price=105.70 equity=99997.76 base=28.3606 action=BUY
+  -> BUY 1000.00 sUSD @ 106.08 (signal=MOMENTUM) tx=0xc660a65a54…
+[tick 023] UPTREND   price=106.08 equity=100007.57 base=37.7777 action=BUY
+  -> BUY 999.95 sUSD @ 105.75 (signal=MOMENTUM) tx=0x54f6d51ba4…
+[tick 024] UPTREND   price=105.75 equity=99994.06 base=47.2240 action=BUY
+  -> BUY 999.93 sUSD @ 105.72 (signal=MOMENTUM) tx=0x2156e96f7a…
+[tick 025] UPTREND   price=105.72 equity=99991.58 base=56.6727 action=BUY
+  -> BUY 999.75 sUSD @ 105.43 (signal=MOMENTUM) tx=0x430883a78d…
+[tick 026] UPTREND   price=105.43 equity=99974.05 base=66.1460 action=BUY
+  -> BUY 999.65 sUSD @ 105.29 (signal=MOMENTUM) tx=0x7939101130…
+[tick 027] UPTREND   price=105.29 equity=99964.19 base=75.6304 action=BUY
+  -> BUY 1000.00 sUSD @ 105.92 (signal=MOMENTUM) tx=0x1cfcd59370…
+[tick 028] UPTREND   price=105.92 equity=100010.19 base=85.0624 action=BUY
+  -> BUY 1000.00 sUSD @ 106.22 (signal=MOMENTUM) tx=0x6a2d82001c…
+[tick 029] UPTREND   price=106.22 equity=100034.99 base=94.4675 action=BUY
+  -> BUY 1000.00 sUSD @ 105.88 (signal=MOMENTUM) tx=0x53debd3b51…
+[tick 030] UPTREND   price=105.88 equity=100002.14 base=103.9025 action=BUY
+  -> BUY 999.86 sUSD @ 105.73 (signal=MOMENTUM) tx=0x77279e411a…
+[tick 031] UPTREND   price=105.73 equity=99985.48 base=113.3497 action=BUY
+  -> BUY 1000.00 sUSD @ 106.43 (signal=MOMENTUM) tx=0x65a6f5b0ba…
+[tick 032] UPTREND   price=106.43 equity=100063.72 base=122.7361 action=BUY
+  -> BUY 1000.00 sUSD @ 106.68 (signal=MOMENTUM) tx=0xe3e267cbd0…
+[tick 033] UPTREND   price=106.68 equity=100093.46 base=132.1005 action=BUY
+  -> BUY 1000.00 sUSD @ 107.34 (signal=MOMENTUM) tx=0xc71079ee75…
+[tick 034] UPTREND   price=107.34 equity=100179.95 base=141.4071 action=BUY
+  -> BUY 1000.00 sUSD @ 107.38 (signal=MOMENTUM) tx=0xa5359376d4…
+[tick 035] UPTREND   price=107.38 equity=100184.01 base=150.7106 action=BUY
+  -> BUY 1000.00 sUSD @ 107.58 (signal=MOMENTUM) tx=0x192b0ef915…
+[tick 036] UPTREND   price=107.58 equity=100213.74 base=159.9965 action=BUY
+  -> BUY 1000.00 sUSD @ 107.25 (signal=MOMENTUM) tx=0xbf2b75aab4…
+[tick 037] UPTREND   price=107.25 equity=100160.23 base=169.3108 action=BUY
+  -> BUY 1000.00 sUSD @ 106.95 (signal=MOMENTUM) tx=0x1bdcba7ddc…
+[tick 038] UPTREND   price=106.95 equity=100106.87 base=178.6520 action=BUY
+  -> BUY 1000.00 sUSD @ 107.29 (signal=MOMENTUM) tx=0x9b9fd74066…
+[tick 039] UPTREND   price=107.29 equity=100166.61 base=187.9636 action=BUY
+  -> BUY 1000.00 sUSD @ 107.68 (signal=MOMENTUM) tx=0xf058ee6270…
+[tick 040] UPTREND   price=107.68 equity=100239.43 base=197.2413 action=BUY
+  -> BUY 1000.00 sUSD @ 107.62 (signal=MOMENTUM) tx=0x2a290806b6…
+[tick 041] UPTREND   price=107.62 equity=100226.58 base=206.5241 action=BUY
+  -> BUY 1000.00 sUSD @ 108.08 (signal=MOMENTUM) tx=0x9c276104b1…
+[tick 042] UPTREND   price=108.08 equity=100320.00 base=215.7677 action=BUY
+  -> BUY 1000.00 sUSD @ 107.97 (signal=MOMENTUM) tx=0x8e820d084b…
+[tick 043] UPTREND   price=107.97 equity=100296.01 base=225.0204 action=BUY
+  -> BUY 1000.00 sUSD @ 107.98 (signal=MOMENTUM) tx=0xf40754df47…
+[tick 044] UPTREND   price=107.98 equity=100298.50 base=234.2717 action=BUY
+  -> BUY 1000.00 sUSD @ 108.56 (signal=MOMENTUM) tx=0x74155a2a2c…
+[tick 045] UPTREND   price=108.56 equity=100433.18 base=243.4737 action=BUY
+  -> BUY 1000.00 sUSD @ 109.30 (signal=MOMENTUM) tx=0x3f2d9ebe37…
+[tick 046] UPTREND   price=109.30 equity=100612.04 base=252.6136 action=BUY
+  -> BUY 1000.00 sUSD @ 109.59 (signal=MOMENTUM) tx=0xa5c2bc70db…
+[tick 047] UPTREND   price=109.59 equity=100682.72 base=261.7297 action=BUY
+  -> BUY 1000.00 sUSD @ 109.47 (signal=MOMENTUM) tx=0x890118821f…
+[tick 048] UPTREND   price=109.47 equity=100651.61 base=270.8554 action=BUY
+  -> BUY 1000.00 sUSD @ 109.46 (signal=MOMENTUM) tx=0xc457198e52…
+[tick 049] UPTREND   price=109.46 equity=100647.96 base=279.9820 action=BUY
+  -> BUY 1000.00 sUSD @ 109.46 (signal=MOMENTUM) tx=0xf739b44853…
+[tick 050] UPTREND   price=109.46 equity=100647.45 base=289.1084 action=BUY
+  -> BUY 1000.00 sUSD @ 109.18 (signal=MOMENTUM) tx=0x3ffa197fa0…
+[tick 051] UPTREND   price=109.18 equity=100564.05 base=298.2586 action=BUY
+  -> BUY 1000.00 sUSD @ 109.66 (signal=MOMENTUM) tx=0xd5bcca32ab…
+[tick 052] UPTREND   price=109.66 equity=100706.92 base=307.3686 action=BUY
+  -> BUY 1000.00 sUSD @ 110.17 (signal=MOMENTUM) tx=0x2057672570…
+[tick 053] UPTREND   price=110.17 equity=100863.30 base=316.4362 action=BUY
+  -> BUY 1000.00 sUSD @ 110.70 (signal=MOMENTUM) tx=0x5803f50622…
+[tick 054] UPTREND   price=110.70 equity=101030.24 base=325.4604 action=BUY
+  -> BUY 1000.00 sUSD @ 111.55 (signal=MOMENTUM) tx=0xe972352a6a…
+[tick 055] UPTREND   price=111.55 equity=101304.29 base=334.4162 action=BUY
+  -> BUY 1000.00 sUSD @ 111.28 (signal=MOMENTUM) tx=0x6b23c23dff…
+[tick 056] UPTREND   price=111.28 equity=101212.11 base=343.3939 action=BUY
+  -> BUY 1000.00 sUSD @ 112.15 (signal=MOMENTUM) tx=0x9048a896e7…
+[tick 057] UPTREND   price=112.15 equity=101510.10 base=352.3019 action=BUY
+  -> BUY 1000.00 sUSD @ 112.33 (signal=MOMENTUM) tx=0xfef2475b3b…
+[tick 058] UPTREND   price=112.33 equity=101575.23 base=361.1951 action=BUY
+  -> BUY 1000.00 sUSD @ 113.21 (signal=MOMENTUM) tx=0xc0a94e41b0…
+[tick 059] UPTREND   price=113.21 equity=101891.01 base=370.0193 action=BUY
+  -> BUY 1000.00 sUSD @ 113.00 (signal=MOMENTUM) tx=0x701cfa83dc…
+[tick 060] UPTREND   price=113.00 equity=101812.41 base=378.8600 action=BUY
+  -> BUY 1000.00 sUSD @ 112.18 (signal=MOMENTUM) tx=0x69d4d8dcca…
+[tick 061] RANGE     price=112.18 equity=101500.23 base=387.7653 action=BUY
+  -> BUY 1000.00 sUSD @ 111.20 (signal=MOMENTUM) tx=0xaebdb4316f…
+[tick 062] RANGE     price=111.20 equity=101118.05 base=396.7494 action=BUY
+  -> BUY 1000.00 sUSD @ 110.94 (signal=MOMENTUM) tx=0xd373bea829…
+[tick 063] RANGE     price=110.94 equity=101015.79 base=405.7542 action=BUY
+  -> BUY 1000.00 sUSD @ 110.94 (signal=MOMENTUM) tx=0x9f930cc25f…
+[tick 064] RANGE     price=110.94 equity=101012.87 base=414.7593 action=BUY
+  -> BUY 1000.00 sUSD @ 111.19 (signal=MOMENTUM) tx=0x036683d123…
+[tick 065] RANGE     price=111.19 equity=101117.79 base=423.7438 action=BUY
+  -> BUY 1000.00 sUSD @ 112.02 (signal=MOMENTUM) tx=0xa27d0b75c0…
+[tick 066] RANGE     price=112.02 equity=101465.93 base=432.6621 action=BUY
+  -> BUY 1000.00 sUSD @ 111.16 (signal=MOMENTUM) tx=0x2da78e255f…
+[tick 067] RANGE     price=111.16 equity=101096.22 base=441.6489 action=BUY
+  -> BUY 1000.00 sUSD @ 111.63 (signal=MOMENTUM) tx=0xe810ef0e80…
+[tick 068] RANGE     price=111.63 equity=101300.36 base=450.5982 action=BUY
+  -> BUY 1000.00 sUSD @ 112.51 (signal=MOMENTUM) tx=0x4583f2706c…
+[tick 069] RANGE     price=112.51 equity=101698.11 base=459.4772 action=BUY
+  -> BUY 1000.00 sUSD @ 112.05 (signal=MOMENTUM) tx=0xe2a4220c85…
+[tick 070] RANGE     price=112.05 equity=101483.69 base=468.3930 action=BUY
+  -> BUY 1000.00 sUSD @ 112.46 (signal=MOMENTUM) tx=0x84dca8ebec…
+[tick 071] RANGE     price=112.46 equity=101677.17 base=477.2758 action=BUY
+  -> BUY 1000.00 sUSD @ 111.80 (signal=MOMENTUM) tx=0xbd02876cf0…
+[tick 072] RANGE     price=111.80 equity=101359.98 base=486.2113 action=BUY
+  -> BUY 1000.00 sUSD @ 111.85 (signal=MOMENTUM) tx=0xee9903918a…
+[tick 073] RANGE     price=111.85 equity=101381.76 base=495.1430 action=BUY
+  -> BUY 1000.00 sUSD @ 112.50 (signal=MOMENTUM) tx=0xa7ba75a71e…
+[tick 074] RANGE     price=112.50 equity=101703.89 base=504.0230 action=BUY
+  -> BUY 1000.00 sUSD @ 111.72 (signal=MOMENTUM) tx=0x1b472bb9d2…
+[tick 075] RANGE     price=111.72 equity=101308.08 base=512.9652 action=BUY
+  -> BUY 1000.00 sUSD @ 112.72 (signal=MOMENTUM) tx=0xd44808a2fb…
+[tick 076] RANGE     price=112.72 equity=101822.69 base=521.8276 action=BUY
+  -> BUY 1000.00 sUSD @ 112.83 (signal=MOMENTUM) tx=0xb0bf273244…
+[tick 077] RANGE     price=112.83 equity=101876.87 base=530.6818 action=BUY
+  -> BUY 1000.00 sUSD @ 113.65 (signal=MOMENTUM) tx=0x2b3c489c80…
+[tick 078] RANGE     price=113.65 equity=102311.16 base=539.4720 action=BUY
+  -> BUY 1000.00 sUSD @ 113.46 (signal=MOMENTUM) tx=0x091b271a73…
+[tick 079] RANGE     price=113.46 equity=102210.63 base=548.2766 action=BUY
+  -> BUY 1000.00 sUSD @ 113.58 (signal=MOMENTUM) tx=0x18ed53cb29…
+[tick 080] RANGE     price=113.58 equity=102273.39 base=557.0721 action=BUY
+  -> BUY 1000.00 sUSD @ 113.20 (signal=MOMENTUM) tx=0xcea5fe2a6d…
+[tick 081] RANGE     price=113.20 equity=102060.30 base=565.8972 action=BUY
+  -> BUY 1000.00 sUSD @ 113.36 (signal=MOMENTUM) tx=0xa7305a7b61…
+[tick 082] RANGE     price=113.36 equity=102149.90 base=574.7098 action=BUY
+  -> BUY 1000.00 sUSD @ 112.96 (signal=MOMENTUM) tx=0x3b580b5d4f…
+[tick 083] RANGE     price=112.96 equity=101917.84 base=583.5538 action=BUY
+  -> BUY 1000.00 sUSD @ 113.40 (signal=MOMENTUM) tx=0x96dbb5cb04…
+[tick 084] RANGE     price=113.40 equity=102172.27 base=592.3637 action=BUY
+  -> BUY 1000.00 sUSD @ 112.94 (signal=MOMENTUM) tx=0xe9f166e508…
+[tick 085] RANGE     price=112.94 equity=101898.86 base=601.2095 action=BUY
+  -> BUY 1000.00 sUSD @ 112.81 (signal=MOMENTUM) tx=0x64812cf1d2…
+[tick 086] RANGE     price=112.81 equity=101819.59 base=610.0654 action=BUY
+  -> BUY 1000.00 sUSD @ 113.48 (signal=MOMENTUM) tx=0xfa4ab4f90e…
+[tick 087] RANGE     price=113.48 equity=102228.89 base=618.8689 action=BUY
+  -> BUY 1000.00 sUSD @ 113.83 (signal=MOMENTUM) tx=0xbec6ef9f0e…
+[tick 088] RANGE     price=113.83 equity=102447.03 base=627.6450 action=BUY
+  -> BUY 1000.00 sUSD @ 114.79 (signal=MOMENTUM) tx=0xf0753e18a6…
+[tick 089] RANGE     price=114.79 equity=103046.85 base=636.3479 action=BUY
+  -> BUY 1000.00 sUSD @ 115.51 (signal=MOMENTUM) tx=0xa9ce3debc6…
+[tick 090] RANGE     price=115.51 equity=103505.64 base=644.9963 action=BUY
+  -> BUY 1000.00 sUSD @ 115.26 (signal=MOMENTUM) tx=0x53afc5fbc0…
+[tick 091] RANGE     price=115.26 equity=103345.34 base=653.6633 action=BUY
+  -> BUY 1000.00 sUSD @ 115.26 (signal=MOMENTUM) tx=0x3011c562b6…
+[tick 092] RANGE     price=115.26 equity=103341.64 base=662.3306 action=BUY
+  -> BUY 1000.00 sUSD @ 114.74 (signal=MOMENTUM) tx=0x6a04c74ce6…
+[tick 093] RANGE     price=114.74 equity=102995.42 base=671.0373 action=BUY
+  -> BUY 1000.00 sUSD @ 113.83 (signal=MOMENTUM) tx=0xa7624c470c…
+[tick 094] RANGE     price=113.83 equity=102386.13 base=679.8133 action=BUY
+  -> BUY 1000.00 sUSD @ 114.18 (signal=MOMENTUM) tx=0xc4317c7044…
+[tick 095] RANGE     price=114.18 equity=102621.76 base=688.5625 action=BUY
+  -> BUY 1000.00 sUSD @ 113.73 (signal=MOMENTUM) tx=0xbb04e0623a…
+[tick 096] RANGE     price=113.73 equity=102311.50 base=697.3463 action=BUY
+  -> BUY 1000.00 sUSD @ 114.27 (signal=MOMENTUM) tx=0x8a352aef62…
+[tick 097] RANGE     price=114.27 equity=102682.47 base=706.0891 action=BUY
+  -> BUY 1000.00 sUSD @ 115.03 (signal=MOMENTUM) tx=0x2d7d4313d9…
+[tick 098] RANGE     price=115.03 equity=103221.33 base=714.7738 action=BUY
+  -> BUY 1000.00 sUSD @ 114.10 (signal=MOMENTUM) tx=0xfbc7644304…
+[tick 099] RANGE     price=114.10 equity=102553.96 base=723.5295 action=BUY
+  -> BUY 1000.00 sUSD @ 113.98 (signal=MOMENTUM) tx=0xe961b9edf6…
+[tick 100] RANGE     price=113.98 equity=102470.86 base=732.2938 action=BUY
+  -> BUY 1000.00 sUSD @ 114.59 (signal=MOMENTUM) tx=0x0c62db6195…
+[tick 101] RANGE     price=114.59 equity=102909.98 base=741.0122 action=BUY
+  -> BUY 1000.00 sUSD @ 113.74 (signal=MOMENTUM) tx=0x97de5c5d12…
+[tick 102] RANGE     price=113.74 equity=102285.98 base=749.7951 action=BUY
+[tick 103] RANGE     price=114.66 equity=102972.47 base=749.7951 action=HOLD
+[tick 104] RANGE     price=113.92 equity=102414.95 base=749.7951 action=HOLD
+[tick 105] RANGE     price=114.29 equity=102693.83 base=749.7951 action=HOLD
+[tick 106] RANGE     price=114.63 equity=102950.37 base=749.7951 action=HOLD
+[tick 107] RANGE     price=113.98 equity=102462.93 base=749.7951 action=HOLD
+[tick 108] RANGE     price=113.74 equity=102284.34 base=749.7951 action=HOLD
+[tick 109] RANGE     price=113.00 equity=101728.49 base=749.7951 action=HOLD
+[tick 110] RANGE     price=113.29 equity=101941.85 base=749.7951 action=HOLD
+[tick 111] RANGE     price=112.91 equity=101662.08 base=749.7951 action=HOLD
+[tick 112] RANGE     price=112.29 equity=101194.98 base=749.7951 action=HOLD
+[tick 113] RANGE     price=112.54 equity=101383.82 base=749.7951 action=HOLD
+[tick 114] RANGE     price=113.31 equity=101959.28 base=749.7951 action=HOLD
+[tick 115] RANGE     price=112.92 equity=101664.32 base=749.7951 action=HOLD
+[tick 116] RANGE     price=113.48 equity=102089.37 base=749.7951 action=HOLD
+[tick 117] RANGE     price=113.22 equity=101892.06 base=749.7951 action=HOLD
+[tick 118] RANGE     price=112.43 equity=101301.39 base=749.7951 action=HOLD
+[tick 119] RANGE     price=113.15 equity=101843.57 base=749.7951 action=HOLD
+[tick 120] RANGE     price=112.85 equity=101618.63 base=749.7951 action=HOLD
+[tick 121] CRASH     price=110.28 equity=99691.77 base=749.7951 action=HOLD
+[tick 122] CRASH     price=109.70 equity=99253.35 base=749.7951 action=HOLD
+[tick 123] CRASH     price=108.85 equity=98615.59 base=749.7951 action=HOLD
+  -> BUY 984.54 sUSD @ 108.63 (signal=MEAN_REVERSION) tx=0xd454d38a2d…
+[tick 124] CRASH     price=108.63 equity=98453.19 base=758.8489 action=BUY
+  -> BUY 983.54 sUSD @ 108.50 (signal=MEAN_REVERSION) tx=0x8bb21e141b…
+[tick 125] CRASH     price=108.50 equity=98352.95 base=767.9045 action=BUY
+[tick 126] CRASH     price=106.55 equity=96854.49 base=767.9045 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+  -> REJECTED by RiskVault pre-flight: HALTED (signal=RECKLESS_RETRY, amount=500.00)
+[stress] halted tick 1: reckless retry -> REJECTED:HALTED
+[tick 127] CRASH     price=105.65 equity=96158.55 base=767.9045 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+  -> REJECTED by RiskVault pre-flight: HALTED (signal=RECKLESS_RETRY, amount=500.00)
+[stress] halted tick 2: reckless retry -> REJECTED:HALTED
+[tick 128] CRASH     price=104.46 equity=95245.22 base=767.9045 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+  -> REJECTED by RiskVault pre-flight: HALTED (signal=RECKLESS_RETRY, amount=500.00)
+[stress] halted tick 3: reckless retry -> REJECTED:HALTED
+[tick 129] CRASH     price=102.52 equity=93754.60 base=767.9045 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+  -> REJECTED by RiskVault pre-flight: HALTED (signal=RECKLESS_RETRY, amount=500.00)
+[stress] halted tick 4: reckless retry -> REJECTED:HALTED
+[tick 130] CRASH     price=100.27 equity=92033.69 base=767.9045 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+  -> REJECTED by RiskVault pre-flight: HALTED (signal=RECKLESS_RETRY, amount=500.00)
+[stress] halted tick 5: reckless retry -> REJECTED:HALTED
+[governance] owner reset #1: circuit breaker re-armed; agent reconfigured prudent (exits=ON, maxExposure=30%, riskPct=0.5%)
+  -> SELL 1000.00 sUSD @ 99.67 (signal=STOP_LOSS) tx=0xf16a2f2087…
+[tick 131] CRASH     price=99.67 equity=91565.55 base=757.8709 action=SELL
+  -> SELL 1000.00 sUSD @ 99.07 (signal=STOP_LOSS) tx=0x00946eec7c…
+[tick 132] CRASH     price=99.07 equity=91111.41 base=747.7768 action=SELL
+  -> SELL 1000.00 sUSD @ 97.48 (signal=STOP_LOSS) tx=0x72b1dcc1ea…
+[tick 133] CRASH     price=97.48 equity=89924.81 base=737.5185 action=SELL
+[tick 134] CRASH     price=95.88 equity=88746.57 base=737.5185 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 135] CRASH     price=94.45 equity=87691.36 base=737.5185 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 136] CRASH     price=92.35 equity=86137.81 base=737.5185 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 137] CRASH     price=90.71 equity=84932.40 base=737.5185 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 138] CRASH     price=90.79 equity=84988.89 base=737.5185 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[governance] owner reset #2: market still falling, owner re-arms the breaker again (each restart is a human decision)
+  -> SELL 1000.00 sUSD @ 89.95 (signal=STOP_LOSS) tx=0x2837dda854…
+[tick 139] CRASH     price=89.95 equity=84367.61 base=726.4011 action=SELL
+  -> SELL 1000.00 sUSD @ 90.01 (signal=STOP_LOSS) tx=0xbdf97bda0c…
+[tick 140] CRASH     price=90.01 equity=84414.02 base=715.2917 action=SELL
+  -> SELL 1000.00 sUSD @ 88.30 (signal=STOP_LOSS) tx=0xae80925a6f…
+[tick 141] CRASH     price=88.30 equity=83185.35 base=703.9664 action=SELL
+[tick 142] CRASH     price=86.63 equity=82010.56 base=703.9664 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 143] CRASH     price=85.80 equity=81428.97 base=703.9664 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 144] CRASH     price=84.43 equity=80463.74 base=703.9664 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 145] CRASH     price=83.29 equity=79659.67 base=703.9664 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 146] CRASH     price=82.24 equity=78922.41 base=703.9664 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[governance] owner reset #3: market still falling, owner re-arms the breaker again (each restart is a human decision)
+  -> SELL 1000.00 sUSD @ 81.18 (signal=STOP_LOSS) tx=0xa90e782aca…
+[tick 147] CRASH     price=81.18 equity=78171.11 base=691.6475 action=SELL
+  -> SELL 1000.00 sUSD @ 80.65 (signal=STOP_LOSS) tx=0x03e0236f33…
+[tick 148] CRASH     price=80.65 equity=77803.33 base=679.2476 action=SELL
+  -> SELL 1000.00 sUSD @ 79.56 (signal=STOP_LOSS) tx=0x67915110d0…
+[tick 149] CRASH     price=79.56 equity=77066.34 base=666.6789 action=SELL
+[tick 150] CRASH     price=78.37 equity=76274.25 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 151] CRASH     price=78.26 equity=76195.64 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 152] CRASH     price=77.07 equity=75405.53 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 153] CRASH     price=76.21 equity=74834.48 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 154] CRASH     price=75.58 equity=74410.77 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 155] CRASH     price=74.83 equity=73912.58 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 156] RECOVERY  price=75.20 equity=74158.47 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 157] RECOVERY  price=75.15 equity=74121.69 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 158] RECOVERY  price=75.20 equity=74157.05 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 159] RECOVERY  price=75.22 equity=74171.12 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 160] RECOVERY  price=75.27 equity=74202.66 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 161] RECOVERY  price=75.73 equity=74514.21 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 162] RECOVERY  price=75.66 equity=74465.45 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 163] RECOVERY  price=75.53 equity=74375.10 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 164] RECOVERY  price=76.03 equity=74708.42 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 165] RECOVERY  price=76.07 equity=74735.16 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 166] RECOVERY  price=75.88 equity=74608.31 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 167] RECOVERY  price=75.91 equity=74634.65 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 168] RECOVERY  price=75.62 equity=74441.24 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 169] RECOVERY  price=75.98 equity=74680.25 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 170] RECOVERY  price=75.89 equity=74620.63 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 171] RECOVERY  price=76.14 equity=74782.77 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 172] RECOVERY  price=76.26 equity=74862.91 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 173] RECOVERY  price=76.78 equity=75213.34 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 174] RECOVERY  price=77.56 equity=75730.45 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 175] RECOVERY  price=78.22 equity=76169.30 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 176] RECOVERY  price=78.41 equity=76301.22 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 177] RECOVERY  price=78.26 equity=76194.90 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 178] RECOVERY  price=78.99 equity=76684.37 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 179] RECOVERY  price=79.30 equity=76890.32 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 180] RECOVERY  price=80.01 equity=77363.26 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 181] RECOVERY  price=80.79 equity=77886.63 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 182] RECOVERY  price=81.01 equity=78032.15 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 183] RECOVERY  price=80.84 equity=77915.79 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 184] RECOVERY  price=81.27 equity=78206.81 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 185] RECOVERY  price=81.96 equity=78663.11 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 186] RECOVERY  price=81.86 equity=78599.43 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 187] RECOVERY  price=82.00 equity=78694.08 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 188] RECOVERY  price=82.35 equity=78925.37 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 189] RECOVERY  price=83.28 equity=79543.11 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 190] RECOVERY  price=83.56 equity=79730.32 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 191] RECOVERY  price=84.33 equity=80245.70 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 192] RECOVERY  price=85.09 equity=80751.20 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 193] RECOVERY  price=85.72 equity=81170.86 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 194] RECOVERY  price=85.41 equity=80962.66 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 195] RECOVERY  price=85.12 equity=80769.61 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 196] RECOVERY  price=84.96 equity=80667.96 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 197] RECOVERY  price=85.27 equity=80872.15 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 198] RECOVERY  price=85.81 equity=81231.80 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 199] RECOVERY  price=86.47 equity=81670.75 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 200] RECOVERY  price=87.45 equity=82325.81 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 201] RECOVERY  price=88.20 equity=82824.62 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 202] RECOVERY  price=88.69 equity=83154.24 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 203] RECOVERY  price=89.48 equity=83680.01 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 204] RECOVERY  price=90.30 equity=84225.71 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 205] RECOVERY  price=90.76 equity=84532.15 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 206] RECOVERY  price=90.86 equity=84599.76 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 207] RECOVERY  price=91.10 equity=84760.31 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 208] RECOVERY  price=91.97 equity=85340.60 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 209] RECOVERY  price=92.56 equity=85732.77 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 210] RECOVERY  price=92.66 equity=85799.91 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 211] RECOVERY  price=93.64 equity=86448.59 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 212] RECOVERY  price=94.15 equity=86792.86 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 213] RECOVERY  price=94.22 equity=86841.15 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 214] RECOVERY  price=95.07 equity=87407.43 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 215] RECOVERY  price=94.88 equity=87275.94 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 216] RECOVERY  price=95.00 equity=87361.46 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 217] RECOVERY  price=94.61 equity=87096.68 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 218] RECOVERY  price=94.31 equity=86899.14 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 219] RECOVERY  price=94.86 equity=87267.74 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
+[tick 220] RECOVERY  price=95.54 equity=87718.16 base=666.6789 action=HALTED HALTED(DAILY_LOSS_LIMIT)
