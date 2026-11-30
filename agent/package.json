@@ -1,0 +1,1 @@
+{"dependencies":{"ethers":"^6.13.4"},"description":"Autonomous trading agent gated by the on-chain RiskVault (HSK Chain Horizon Hackathon, Track 1).","name":"sentinelvault-agent","private":true,"scripts":{"replay":"node replay.js","replay:stress":"node replay-stress.js","serve":"node src/server.js"},"type":"commonjs","version":"1.0.0"}
