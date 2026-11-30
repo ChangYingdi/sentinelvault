@@ -58,7 +58,7 @@ async function main() {
   }
 
   const agent = new TradingAgent({
-    vault: contracts.vault, feed: contracts.feed, quote: contracts.quote, base: contracts.base,
+    vault: contracts.vault.connect(agentSigner), feed: contracts.feed, quote: contracts.quote, base: contracts.base,
     agentSigner, keeperSigner: ownerSigner, ownerSigner, logger: (s) => console.log(s), riskPct: 0.01,
   });
 
