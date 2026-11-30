@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentinelVault — On-Chain Risk Firewall for AI Trading Agents</title>
+<style>
+  :root { --bg:#0b0f14; --panel:#121922; --line:#223041; --txt:#dbe7f3; --dim:#8aa0b4; --grn:#2ecc71; --red:#e74c3c; --amb:#f1c40f; --acc:#4da3ff; }
+  * { box-sizing:border-box; font-family:ui-sans-serif,system-ui,"PingFang SC","Microsoft YaHei",sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--txt); }
+  header { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+  h1 { font-size:20px; margin:0; } h1 span { color:var(--acc); }
+  .sub { color:var(--dim); font-size:12px; }
+  .badge { padding:4px 12px; border-radius:999px; font-weight:700; font-size:13px; }
+  .badge.ok { background:#123524; color:var(--grn); border:1px solid var(--grn); }
+  .badge.halt { background:#3d1712; color:var(--red); border:1px solid var(--red); }
+  main { display:grid; grid-template-columns:repeat(12,1fr); gap:14px; padding:16px 24px; max-width:1400px; margin:0 auto; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .stat { grid-column:span 3; } .stat .v { font-size:24px; font-weight:700; margin-top:4px; }
+  .stat .k { color:var(--dim); font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+  .wide { grid-column:span 8; } .side { grid-column:span 4; }
+  @media (max-width:900px){ .stat,.wide,.side{grid-column:span 12;} }
+  canvas { width:100%; height:220px; display:block; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  td,th { padding:5px 6px; border-bottom:1px solid var(--line); text-align:left; }
+  .buy{color:var(--grn)} .sell{color:var(--amb)} .rej{color:var(--red)}
+  .params div { display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px dashed var(--line); font-size:13px; }
+  .cmd { display:flex; gap:8px; margin-top:10px; }
+  .cmd input { flex:1; background:#0d141d; border:1px solid var(--line); border-radius:8px; color:var(--txt); padding:10px 12px; font-size:14px; }
+  .cmd button { background:var(--acc); border:0; color:#04121f; font-weight:700; padding:10px 18px; border-radius:8px; cursor:pointer; }
+  .chips { margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { font-size:12px; border:1px solid var(--line); background:#0d141d; color:var(--dim); border-radius:999px; padding:4px 10px; cursor:pointer; }
+  #cmdResult { margin-top:10px; font-size:13px; color:var(--acc); min-height:18px; }
+  h3 { margin:0 0 8px; font-size:14px; color:var(--dim); text-transform:uppercase; letter-spacing:.06em; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🛡️ <span>SentinelVault</span> — AI Trading Agent, Guarded On-Chain</h1>
+    <div class="sub">链上风控保险库 · The agent proposes, the vault disposes. Every trade is validated by hard risk rules in the RiskVault contract (HSK Chain).</div>
+  </div>
+  <div id="haltBadge" class="badge ok">● TRADING LIVE 交易中</div>
+</header>
+<main>
+  <div class="card stat"><div class="k">Equity 净值 (sUSD)</div><div class="v" id="equity">—</div></div>
+  <div class="card stat"><div class="k">Daily PnL 今日盈亏</div><div class="v" id="pnl">—</div></div>
+  <div class="card stat"><div class="k">Position 持仓 (sAST)</div><div class="v" id="pos">—</div></div>
+  <div class="card stat"><div class="k">Drawdown from Peak 回撤</div><div class="v" id="dd">—</div></div>
+
+  <div class="card wide">
+    <h3>Equity Curve 净值曲线</h3>
+    <canvas id="chart" width="900" height="220"></canvas>
+  </div>
+  <div class="card side">
+    <h3>On-Chain Risk Parameters 链上风控参数</h3>
+    <div class="params" id="params"></div>
+    <div class="sub" style="margin-top:8px">Owner-only, enforced by the contract — the agent cannot change or bypass them. 仅所有者可调，合约强制执行，agent 无权修改或绕过。</div>
+  </div>
+
+  <div class="card wide">
+    <h3>Conversational Control 对话式调参</h3>
+    <div class="sub">Talk to the vault in English or Chinese — parameter changes are written on-chain via RiskVault.updateParams. 用自然语言调参，变更直接上链。</div>
+    <div class="cmd">
+      <input id="cmdInput" placeholder="e.g. 把单笔上限改成 50 · set daily loss to 2% · 暂停 · buy 200">
+      <button id="cmdBtn">Send 发送</button>
+    </div>
+    <div class="chips">
+      <span class="chip">把单笔上限改成 50</span>
+      <span class="chip">set daily loss to 2%</span>
+      <span class="chip">把回撤改成 5%</span>
+      <span class="chip">暂停</span>
+      <span class="chip">恢复</span>
+      <span class="chip">状态</span>
+    </div>
+    <div id="cmdResult"></div>
+  </div>
+  <div class="card side">
+    <h3>Risk Events 风控事件</h3>
+    <div id="events" class="sub">—</div>
+  </div>
+
+  <div class="card wide">
+    <h3>Recent Trades 最近成交</h3>
+    <table><thead><tr><th>Tick</th><th>Side</th><th>Amount (sUSD)</th><th>Price</th><th>Signal</th><th>Tx</th></tr></thead><tbody id="trades"></tbody></table>
+  </div>
+  <div class="card side">
+    <h3>Rejected Orders 被拒绝的订单</h3>
+    <table><thead><tr><th>Tick</th><th>Reason</th></tr></thead><tbody id="rejs"></tbody></table>
+  </div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+function drawChart(curve) {
+  const c = $('chart'), ctx = c.getContext('2d');
+  const W = c.width, H = c.height;
+  ctx.clearRect(0, 0, W, H);
+  if (curve.length < 2) return;
+  const eq = curve.map(s => s.equity);
+  const min = Math.min(...eq) * 0.999, max = Math.max(...eq) * 1.001;
+  ctx.strokeStyle = '#223041'; ctx.beginPath(); ctx.moveTo(0, H - (100000 - min) / (max - min) * H); ctx.lineTo(W, H - (100000 - min) / (max - min) * H); ctx.stroke();
+  ctx.strokeStyle = '#4da3ff'; ctx.lineWidth = 2; ctx.beginPath();
+  eq.forEach((v, i) => { const x = i / (eq.length - 1) * W, y = H - (v - min) / (max - min) * H; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
+  ctx.stroke();
+}
+async function refresh() {
+  try {
+    const d = await (await fetch('/api/state')).json();
+    const s = d.snapshot && d.snapshot.state;
+    if (!s) return;
+    $('equity').textContent = s.equity.toFixed(2);
+    $('pnl').textContent = (s.dailyPnl >= 0 ? '+' : '') + s.dailyPnl.toFixed(2);
+    $('pnl').style.color = s.dailyPnl >= 0 ? 'var(--grn)' : 'var(--red)';
+    $('pos').textContent = s.baseBalance.toFixed(4);
+    $('dd').textContent = s.drawdownPct.toFixed(2) + '%';
+    const b = $('haltBadge');
+    if (s.halted) { b.className = 'badge halt'; b.textContent = '⛔ HALTED 已熔断: ' + (s.haltReason || ''); }
+    else { b.className = 'badge ok'; b.textContent = '● TRADING LIVE 交易中'; }
+    $('params').innerHTML = [
+      ['Max trade 单笔上限', s.params.maxTradeQuote.toFixed(0) + ' sUSD'],
+      ['Daily loss limit 日亏损上限', (s.params.dailyLossBps / 100) + '%'],
+      ['Max drawdown 最大回撤', (s.params.maxDrawdownBps / 100) + '%'],
+      ['Cooldown 冷却', s.params.cooldownSec + 's'],
+      ['Max price age 价格时效', s.params.maxPriceAgeSec + 's'],
+      ['Trades 成交笔数', s.tradeCount],
+    ].map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('');
+    $('trades').innerHTML = d.trades.slice(-10).reverse().map(t =>
+      `<tr><td>${t.tick}</td><td class="${t.isBuy ? 'buy' : 'sell'}">${t.isBuy ? 'BUY 买' : 'SELL 卖'}</td><td>${t.quoteAmount.toFixed(2)}</td><td>${t.price.toFixed(2)}</td><td>${t.signal}</td><td>${t.txHash.slice(0, 10)}…</td></tr>`).join('');
+    $('rejs').innerHTML = d.rejections.slice(-8).reverse().map(r =>
+      `<tr><td>${r.tick}</td><td class="rej">${r.reason}</td></tr>`).join('');
+    $('events').innerHTML = d.haltEvents.length
+      ? d.haltEvents.map(h => `⛔ tick ${h.tick}: <b style="color:var(--red)">${h.reason}</b> @ equity ${h.equity.toFixed(2)}`).join('<br>')
+      : 'No halts yet. 暂无熔断。';
+    drawChart(d.equityCurve);
+  } catch (e) { /* server warming up */ }
+}
+async function sendCmd(text) {
+  $('cmdResult').textContent = '…';
+  const r = await (await fetch('/api/command', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) })).json();
+  $('cmdResult').textContent = (r.ok ? '✅ ' : '⚠️ ') + r.message;
+  refresh();
+}
+$('cmdBtn').onclick = () => { const v = $('cmdInput').value.trim(); if (v) sendCmd(v); };
+$('cmdInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('cmdBtn').click(); });
+document.querySelectorAll('.chip').forEach(ch => ch.onclick = () => sendCmd(ch.textContent));
+refresh(); setInterval(refresh, 1500);
+</script>
+</body>
+</html>
