@@ -47,7 +47,7 @@ contract RiskVault {
     bool public halted;
     string public haltReason;
     uint256 public tradeCount;
-    uint256 public rejectedCount;  // pre-flight rejections observed via pokeRisk/checkTrade are off-chain; this counts on-chain reverts paths that trip the halt
+    uint256 public rejectedCount;  // number of times the vault has halted (incremented in _trip)
 
     // ---------- events (the agent's on-chain audit log) ----------
     event Deposited(address indexed from, address token, uint256 amount);
