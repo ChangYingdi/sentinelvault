@@ -20,7 +20,7 @@ interface IExchange {
 ///      mock pair, so demos settle against this contract at the feed price.
 ///      It holds its own inventory of both tokens and charges a configurable
 ///      fee in basis points. Production path: HskSwapAdapter (same IExchange
-///      interface, Uniswap-V2-style router) — see src/HskSwapAdapter.sol.
+///      interface, Uniswap-V2-style router) — see HskSwapAdapter.sol (same directory).
 contract SimulatedExchange is IExchange {
     MockERC20 public immutable quoteToken;
     MockERC20 public immutable baseToken;
