@@ -51,14 +51,14 @@ Track 1: AI Agent Trading（奖池 6,000 USDT：3,000 / 2,000 / 1,000）
   SentinelVault pairs an autonomous trading agent (momentum + mean-reversion, position stop-loss) with RiskVault, a smart-contract vault that custodies the funds and validates every trade against hard, owner-tuned risk rules: max single-trade size, a 3% daily-loss limit, an 8% max-drawdown stop that survives day rollovers, a circuit breaker only the owner can reset, trade cooldowns, and stale-price rejection. A bilingual conversational dashboard shows equity/PnL/positions in real time and writes parameter changes ("set max trade to 50", "把日亏损改成 2%") on-chain. In our stress replay, a deliberately reckless agent (exits off, 90% exposure) was halted by the vault's daily-loss rule four times during a crash; every retry was rejected and every restart required the owner. Contracts: 19/19 Foundry tests. Prudent replay over a 220-tick uptrend/range/crash/recovery scenario: +4.62%, max drawdown 2.80%. Testnet note: with no liquid HSKSwap pool on testnet, price feed and venue are simulated behind production interfaces (IPriceFeed / IExchange); a Uniswap-V2-style HskSwapAdapter is implemented and unit-tested, so going live is one owner call.
 - **Description (中文对照)**:
   SentinelVault 由两部分组成：一个自主交易 agent（动量 + 均值回归策略、仓位级止损），和一个 RiskVault 链上保险库——资金由合约托管，每一笔交易都要过六条硬风控：单笔上限、日亏损 3% 上限、8% 最大回撤止损（跨日持续生效）、仅所有者可重置的熔断、交易冷却、价格过期拒绝。双语对话面板实时显示净值/盈亏/持仓，调参命令（「把单笔上限改成 50」）直接上链。在压力回放中，我们故意放出一个失控 agent（关闭退出、90% 敞口），它在暴跌中被日亏损规则熔断 4 次，重试全被拒，每次重启都必须由所有者操作。合约测试 19/19 全过；谨慎策略在 220 tick（上涨→震荡→暴跌→恢复）回放中收益 +4.62%、最大回撤 2.80%。测试网说明：因测试网无可用的 HSKSwap 流动池，价格源与交易场所为模拟实现，但都藏在生产接口（IPriceFeed / IExchange）之后；Uniswap V2 风格的 HskSwapAdapter 已实现并通过单测，上线只需所有者一次调用切换。
-- **GitHub**: （建仓后填公开仓库链接）
-- **Demo video**: （录制后填链接）
-- **Contracts (HSK testnet 133)**: （按 DEPLOY.md 部署后填 RiskVault 地址 + 浏览器链接）
-- **Team**: 3 人（提交时按 DoraHacks 组队栏填三人账号；人数上限官方页未列明，提交前在报名页再确认）
+- **GitHub**: https://github.com/ChangYingdi/sentinelvault
+- **Demo video**: https://www.youtube.com/watch?v=16ySHeIi9J8
+- **Contracts (HSK testnet 133)**: Not deployed — per the submitted design, deployment happens after shortlisting; all evidence is from local-chain replay (see evidence/).
+- **Team**: Solo — Yingdi Chang (submitted as a one-person BUIDL, #52919).
 
-## 待办（提交前）/ Pre-submit TODO
-- [ ] 按 DEPLOY.md 完成测试网部署（卡点：测试地址 keystore + 测试币，均须号主/操作者本人处理）
-- [ ] 建公开 GitHub 仓并 push（须走号主浏览器通道）
-- [ ] 录 2–3 分钟演示视频（脚本见上）
-- [ ] DoraHacks 用现成账号报名 + 提交 BUIDL（截止 12-03 12:00 CST，建议 12-03 09:00 前交完）
-- [ ] 留言板发帖说明与队友的分工（Track 1 我方做 SentinelVault，防撞车）
+## 提交记录 / Submission record
+- [x] 测试网部署：经评估改为入选后部署（证据以本地链回放为准，已在提交说明中如实披露）
+- [x] 公开 GitHub 仓已建并推送：https://github.com/ChangYingdi/sentinelvault
+- [x] 演示视频已录制并公开：https://www.youtube.com/watch?v=16ySHeIi9J8
+- [x] DoraHacks 已提交（2026-12-02，BUIDL #52919，Track 1，状态 Submitted / Under review）
+- [x] 留言板已同步分工（Track 1 我方做 SentinelVault，防撞车）
